@@ -1,1 +1,2 @@
 read clnt
+2. read clts
