@@ -1,2 +1,3 @@
 read clnt
 2. read clts
+3. test git diff
